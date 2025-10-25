@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your mood, your music, your Sonora.</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li class="brand">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <span>SONORA</span>
+            </li>
+
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="songlist">
+            <h1>For everyone who gets it</h1>
+            <div class="songItemContainer"></div>
+        </div>
+
+        <div class="songBanner">
+            <img src="https://via.placeholder.com/300" alt="Album Cover" class="currentCover" id="currentCover">
+            <div class="nowPlaying">
+                <h2 id="currentSongTitle">Select a song to play</h2>
+                <p id="currentSongArtist">—</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom">
+        <div class="playerContent">
+            <div class="songInfo">
+                <img src="https://via.placeholder.com/50" alt="Playing" id="miniCover">
+                <div class="details">
+                    <h4 id="masterSongName">No song playing</h4>
+                    <p id="masterSongArtist">—</p>
+                </div>
+            </div>
+
+            <div class="progressContainer">
+                <span class="timeLabel" id="currentTime">0:00</span>
+                <input type="range" id="myProgressBar" min="0" value="0" max="100">
+                <span class="timeLabel" id="totalTime">0:00</span>
+            </div>
+
+            <div class="icons">
+                <i class="fa-solid fa-shuffle" id="shuffle"></i>
+                <i class="fa-solid fa-backward-step" id="previous"></i>
+                <button id="masterPlay">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+                <i class="fa-solid fa-forward-step" id="next"></i>
+                <i class="fa-solid fa-repeat" id="repeat"></i>
+                <div class="volumeControl">
+                    <i class="fa-solid fa-volume-high" id="volumeIcon"></i>
+                    <input type="range" id="volumeBar" min="0" max="100" value="70">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
